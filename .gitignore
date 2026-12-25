@@ -1,0 +1,9 @@
+# the app, films, photos and models never belong here
+*.apk
+*.glb
+*.mp4
+*.jpg
+*.jpeg
+*.webp
+*.h4d
+*.film

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horse 4D: walk around a real jump</title>
+<meta name="description" content="A jump lasts a second. In the headset it waits for you, life-size, from every side. A preview for the Oculus Go.">
+<meta property="og:title" content="Horse 4D">
+<meta property="og:description" content="A jump has more than one side. Walk around it, life-size, in a headset.">
+<meta property="og:image" content="https://backymacky.github.io/horse-4d/art/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1026ff">
+<link rel="icon" href="art/icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="#top"><img src="art/mark-white.svg" alt="" width="58" height="42">Horse 4D</a><nav><a href="#get">What you get</a><a class="wide" href="#how">How it goes</a><a class="wide" href="#questions">Questions</a></nav></header>
+<main id="top">
+<section class="hero blue">
+<canvas id="horse" role="img" aria-label="A jumping horse drawn in white lines. It draws itself and tilts when you move over it."></canvas>
+<div class="say"><h1 id="big"><span>A jump</span><span>has more than</span><span>one side</span></h1>
+<p class="lead">A real horse, life-size, in the middle of its jump. Walk around it.</p></div>
+<div class="player"><button type="button" id="play" aria-label="Draw it again"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14 9l17 11-17 11z"/></svg></button>
+<div class="track" id="track"><i></i><b></b><input type="range" id="part" min="0" max="1000" value="1000" aria-label="Draw the horse"></div><p>Drag the line</p></div>
+</section>
+
+<section class="studio"><div class="in"><h2>Step into the studio</h2><p class="lead">Put on the headset and the horse is there. Point, and it stops. Turn your hand, and it turns.</p></div>
+<figure><canvas id="room" role="img" aria-label="Drawing of the studio: a horse in blue lines on a light floor"></canvas>
+<div class="panel" aria-hidden="true"><b>Your horse</b><span>Sire x dam's sire</span><div><i class="dot"><svg viewBox="0 0 40 40"><path d="M12 10h6v20h-6zM22 10h6v20h-6z"/></svg></i><em></em><i class="dot s">−</i><i class="dot s">+</i></div></div>
+<figcaption>This is a drawing. In the headset you see the real horse.</figcaption></figure></section>
+
+<section class="paper band" id="get"><div class="in"><h2>What you get</h2>
+<dl><div><dt>The whole jump</dt><dd>From the last stride to the landing. Stop it anywhere, even in mid-air.</dd></div>
+<div><dt>Every side of the horse</dt><dd>Walk round to the front, stand behind it, step in close. It is life-size.</dd></div>
+<div><dt>The real film beside it</dt><dd>One press shows the film of the same jump, so you can always compare.</dd></div>
+<div><dt>Nothing to learn</dt><dd>One headset, one horse, one trigger. The studio around it stays quiet.</dd></div></dl></div></section>
+
+<section class="blue band" id="how"><div class="in">
+<div class="step"><canvas data-step="line" aria-hidden="true"></canvas><div><h2>You film it</h2><p class="lead">One jump, from the side, with nothing in front of the horse.</p></div></div>
+<div class="step"><canvas data-step="fill" aria-hidden="true"></canvas><div><h2>We build it</h2><p class="lead">The jump becomes a horse with a front, a back and a far side.</p></div></div>
+<div class="step"><canvas data-step="tilt" aria-hidden="true"></canvas><div><h2>You walk around it</h2><p class="lead">Put on the headset. The horse is standing there.</p></div></div>
+</div></section>
+
+<section class="paper band"><div class="in facts"><p><b>31</b>horses so far, each with a full jump</p><p><b>1:1</b>the size of the horse itself</p><p><b>60</b>pictures a second</p></div></section>
+
+<section class="studio band"><div class="in"><h2>What is real, and what is not</h2><p class="lead">The jump is real, and so is the coat wherever we have a picture of it. What no camera saw is our best estimate, so a mark there can be different. It never replaces a visit to the horse.</p></div></section>
+
+<section class="paper band" id="questions"><div class="in"><h2>Questions people ask</h2>
+<details><summary>Can I download the app?</summary><p>No. It holds real horses that belong to real people, so we only show it on our own headset.</p></details>
+<details><summary>Is it for sale?</summary><p>No. It is a research preview. Nobody pays for it, and it is not used to sell horses.</p></details>
+<details><summary>How do you make them?</summary><p>From film of the real jump. The recipe stays with us.</p></details>
+<details><summary>Which headset is it for?</summary><p>The Oculus Go. Meta stopped selling it, but it is light, it needs no cables, and it still does this very well.</p></details>
+<details><summary>Can you do my horse?</summary><p>Not yet as a service. If you are filming anyway: stand exactly at the side, keep the camera still, and leave nothing in front of the horse.</p></details>
+</div></section>
+</main>
+<footer class="blue"><img src="art/mark-white.svg" alt="" width="84" height="61"><p>Horse 4D. The line horse is traced from a photo of a real jump.<br>Oculus Go is a name of Meta. We are not connected to Meta. <a href="https://github.com/backyMacky/horse-4d">GitHub</a></p></footer>
+<script src="horse.js"></script>
+</body>
+</html>
